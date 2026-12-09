@@ -1,10 +1,10 @@
 {
-    "versionCode": 200,
-    "version": "5.0",
+    "versionCode": 201,
+    "version": "5.1",
     "apk": "Leichtwerk.apk",
-    "sha256": "80e36a575198ab45a5f94561d39c2d1a6bbe580ba991a92e5989314a99578626",
-    "notes": "Leichtwerk neu gebaut als native Android-App: schneller, viel kleiner, automatische Updates. Etappe 1: Übersicht, Gewicht, Diagramm, Veränderung, Feedback. Blutdruck, Spritzen, Fotos und Stile folgen – die Daten bleiben gespeichert.",
-    "size": 8238098,
+    "sha256": "c9ee09bb71f48ad64bf05c484b2f92054ed6c6419622163a28b7489afdd81a1b",
+    "notes": "Etappe 2: Blutdruck & Puls mit Verlauf und Vorher-Vergleich, Spritzen mit Medikament, Menge und nächstem Termin, Health Connect (Gewicht, Blutdruck, Puls; doppelte Messungen werden zusammengeführt). Fotos, Bericht und Stile folgen – die Daten bleiben gespeichert.",
+    "size": 8287545,
     "date": "2026-12-09",
     "prerelease": true
 }
