@@ -1,0 +1,36 @@
+name: Veröffentlichung anlegen
+
+# Sobald eine neue version.json (mit Leichtwerk.apk) im Hauptzweig liegt, entsteht daraus automatisch
+# die Veröffentlichung. "prerelease": true in version.json = Testversion (wird den Apps nicht als
+# neueste Version angeboten); false = wird als "Latest" allen angeboten.
+on:
+  push:
+    branches: [main]
+    paths: ["version.json"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Prüfen und veröffentlichen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          VER=$(python3 -c "import json;print(json.load(open('version.json'))['version'])")
+          PRE=$(python3 -c "import json;print(str(json.load(open('version.json')).get('prerelease',False)).lower())")
+          SHA=$(python3 -c "import json;print(json.load(open('version.json'))['sha256'])")
+          python3 -c "import json;print(json.load(open('version.json')).get('notes',''))" > notes.txt
+          echo "$SHA  Leichtwerk.apk" | sha256sum -c -
+          if [ "$PRE" = "true" ]; then FLAGS="--prerelease --latest=false"; TITLE="Leichtwerk $VER (Testversion)"; else FLAGS="--latest"; TITLE="Leichtwerk $VER"; fi
+          if gh release view "$VER" >/dev/null 2>&1; then
+            gh release upload "$VER" Leichtwerk.apk version.json --clobber
+            gh release edit "$VER" --title "$TITLE" --notes-file notes.txt $FLAGS
+          else
+            gh release create "$VER" Leichtwerk.apk version.json --title "$TITLE" --notes-file notes.txt $FLAGS
+          fi

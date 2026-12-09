@@ -1,0 +1,10 @@
+{
+    "versionCode": 200,
+    "version": "5.0",
+    "apk": "Leichtwerk.apk",
+    "sha256": "80e36a575198ab45a5f94561d39c2d1a6bbe580ba991a92e5989314a99578626",
+    "notes": "Leichtwerk neu gebaut als native Android-App: schneller, viel kleiner, automatische Updates. Etappe 1: Übersicht, Gewicht, Diagramm, Veränderung, Feedback. Blutdruck, Spritzen, Fotos und Stile folgen – die Daten bleiben gespeichert.",
+    "size": 8238098,
+    "date": "2026-12-09",
+    "prerelease": true
+}
