@@ -1,10 +1,10 @@
 {
-    "versionCode": 201,
-    "version": "5.1",
+    "versionCode": 202,
+    "version": "5.2",
     "apk": "Leichtwerk.apk",
-    "sha256": "c9ee09bb71f48ad64bf05c484b2f92054ed6c6419622163a28b7489afdd81a1b",
-    "notes": "Etappe 2: Blutdruck & Puls mit Verlauf und Vorher-Vergleich, Spritzen mit Medikament, Menge und nächstem Termin, Health Connect (Gewicht, Blutdruck, Puls; doppelte Messungen werden zusammengeführt). Fotos, Bericht und Stile folgen – die Daten bleiben gespeichert.",
-    "size": 8287545,
+    "sha256": "8a01002f700237d92a5357d084c50d810061f55040f50d6ad5098866f1dec659",
+    "notes": "Etappe 3: Fotos sind zurück – bis zu vier pro Messung (Kamera oder Galerie) und das Profilbild. Vorher-Nachher, Raster, Zeitstrahl und 4 Seiten als Bild teilen, Fortschrittsbericht teilen (mit Vorschau), Sicherung als ZIP samt Fotos speichern, teilen und einspielen, CSV-Export und -Import. Stile, Medaillen und Zyklus-Kalender folgen – die Daten bleiben gespeichert.",
+    "size": 8353081,
     "date": "2026-12-09",
     "prerelease": true
 }
