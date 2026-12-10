@@ -1,10 +1,10 @@
 {
-    "versionCode": 203,
-    "version": "5.3",
+    "versionCode": 204,
+    "version": "5.4",
     "apk": "Leichtwerk.apk",
-    "sha256": "d17f6a844b02aef7f53462675641e4034f0761e0c08ca1d7b9173e89592da8b4",
-    "notes": "Etappe 4: Die 52 Design-Stile sind zurück – in neun Gruppen, mit Strukturen und Motiven im Hintergrund. Dein Stil aus der bisherigen Version ist schon eingestellt (Einstellungen → Design). Dazu „Darstellung anpassen“: Automatik hell/dunkel oder Tageszeit, eigene Akzentfarbe, großzügiges Layout, Ziel als Ring oder Kugel. Bericht und Collagen erscheinen in den Farben deines Stils.",
-    "size": 11802463,
+    "sha256": "9fb29815adb2a5c25bcacc5044d90913b64b62e3997085a30c47917f6fe9d8aa",
+    "notes": "Die Ziel-Kugel ist jetzt mit Wasser gefüllt: Wellen an der Oberfläche, und beim Kippen des Handys schwappt es mit. Mit „Effekte reduzieren“ steht es still.",
+    "size": 11802470,
     "date": "2026-12-10",
     "prerelease": true
 }
