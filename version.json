@@ -1,10 +1,10 @@
 {
-    "versionCode": 220,
-    "version": "5.20",
+    "versionCode": 221,
+    "version": "5.21",
     "apk": "Leichtwerk.apk",
-    "sha256": "a730600c523391a69264160027fc21632e435b8f9b8c2ad9e63bef283377741a",
-    "notes": "Testversion: Überraschungen in der Ziel-Kugel an besonderen Tagen, tägliche Erinnerung ans Wiegen (08:00 Uhr, abschaltbar). Fasching und Karfreitag überarbeitet; Texte verraten nichts mehr.",
-    "size": 13778052,
+    "sha256": "58c5aabcc8246bf0888a6059814d3360b57b9ee8507108dd66a8697b2e9be3e8",
+    "notes": "Ziel-Kugel aus echtem Glas, Wasser kippt in alle Richtungen. Gewichtsdiagramm mit Monatsmarken, runden Gewichtslinien und 3D-Schalter. Tägliche Erinnerung ans Wiegen (08:00 Uhr, abschaltbar). Und: An besonderen Tagen wartet in der Kugel eine Überraschung.",
+    "size": 13778050,
     "date": "2026-12-10",
-    "prerelease": true
+    "prerelease": false
 }
