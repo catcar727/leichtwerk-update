@@ -1,10 +1,10 @@
 {
-    "versionCode": 219,
-    "version": "5.19",
+    "versionCode": 220,
+    "version": "5.20",
     "apk": "Leichtwerk.apk",
-    "sha256": "76c80be005572d569c286b5af07b3d7e8dcdd9d6c2b9fb3f982f506ee435727e",
-    "notes": "Testversion: 17 Miniwelten in der Ziel-Kugel (alle Feiertage in BW, Silvester, Halloween, Valentinstag, Fasching, Nikolaus, Geburtstag) mit „Anlass testen“ unter Darstellung anpassen. Tägliche Erinnerung ans Wiegen um 08:00 Uhr und Überraschung an Feiertagen (Einstellungen → Erinnerungen).",
-    "size": 13760589,
+    "sha256": "a730600c523391a69264160027fc21632e435b8f9b8c2ad9e63bef283377741a",
+    "notes": "Testversion: Überraschungen in der Ziel-Kugel an besonderen Tagen, tägliche Erinnerung ans Wiegen (08:00 Uhr, abschaltbar). Fasching und Karfreitag überarbeitet; Texte verraten nichts mehr.",
+    "size": 13778052,
     "date": "2026-12-10",
     "prerelease": true
 }
