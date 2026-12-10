@@ -1,10 +1,10 @@
 {
-    "versionCode": 217,
-    "version": "5.17",
+    "versionCode": 218,
+    "version": "5.18",
     "apk": "Leichtwerk.apk",
-    "sha256": "ee7cd4e9a99209947bc26c1af5d92d020c229dc8eb41ffb7e89b504dfeaf0902",
-    "notes": "Testversion: Ziel-Kugel aus in Blender gerendertem Glas, das Wasser bricht jetzt auch an Vorder- und Rückwand (Handy vor- und zurückkippen). Gewichtsdiagramm mit runden Gewichtslinien, Monatsmarken und hervorgehobenem aktuellem Wert; Schalter „3D“ direkt am Diagramm; Antippen öffnet keinen Eintrag mehr.",
-    "size": 13441871,
+    "sha256": "19167afaab667ed1a30e925c153efa935309f9fea98e59a0b04cd255707a2bd4",
+    "notes": "Testversion: Weihnachts-Miniwelt in der Ziel-Kugel (Fachwerkhäuser, beleuchtete Tannen, Marktstand, gefrorener See mit Schlittschuh-Kindern, Schneefall) bis 26.12., abschaltbar. Dazu aus 5.16/5.17: Glaskugel aus Blender, Wasser kippt nach vorn und hinten, Diagramm mit Monatsmarken und 3D-Schalter, Antippen öffnet keinen Eintrag mehr.",
+    "size": 13469590,
     "date": "2026-12-10",
     "prerelease": true
 }
