@@ -1,10 +1,10 @@
 {
-    "versionCode": 210,
-    "version": "5.10",
+    "versionCode": 211,
+    "version": "5.11",
     "apk": "Leichtwerk.apk",
-    "sha256": "0d9b8cd0bb0b8e2e66a7a76e6f6b06c06421140a1e37fee7cbf1cf250557ea6f",
-    "notes": "Leichtwerk ist neu gebaut: Die App startet schneller, ist deutlich kleiner und bekommt Updates künftig von selbst. Alle Einträge, Fotos und Einstellungen werden übernommen. Neu: Ziel-Kugel als Glaskugel mit bewegtem Wasser, Vorschau vor dem Teilen, der ganze Versionsverlauf unter „Infos zur Version“.",
-    "size": 13278476,
+    "sha256": "bc46d13bb2294c926ac6af972a29124df8b564d60e82c8511f0f28782a6be791",
+    "notes": "Die Versionsnummer steht jetzt klein direkt hinter dem App-Namen auf derselben Linie.",
+    "size": 13278483,
     "date": "2026-12-10",
     "prerelease": false
 }
