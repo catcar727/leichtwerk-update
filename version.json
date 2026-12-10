@@ -1,10 +1,10 @@
 {
-    "versionCode": 202,
-    "version": "5.2",
+    "versionCode": 203,
+    "version": "5.3",
     "apk": "Leichtwerk.apk",
-    "sha256": "8a01002f700237d92a5357d084c50d810061f55040f50d6ad5098866f1dec659",
-    "notes": "Etappe 3: Fotos sind zurück – bis zu vier pro Messung (Kamera oder Galerie) und das Profilbild. Vorher-Nachher, Raster, Zeitstrahl und 4 Seiten als Bild teilen, Fortschrittsbericht teilen (mit Vorschau), Sicherung als ZIP samt Fotos speichern, teilen und einspielen, CSV-Export und -Import. Stile, Medaillen und Zyklus-Kalender folgen – die Daten bleiben gespeichert.",
-    "size": 8353081,
-    "date": "2026-12-09",
+    "sha256": "d17f6a844b02aef7f53462675641e4034f0761e0c08ca1d7b9173e89592da8b4",
+    "notes": "Etappe 4: Die 52 Design-Stile sind zurück – in neun Gruppen, mit Strukturen und Motiven im Hintergrund. Dein Stil aus der bisherigen Version ist schon eingestellt (Einstellungen → Design). Dazu „Darstellung anpassen“: Automatik hell/dunkel oder Tageszeit, eigene Akzentfarbe, großzügiges Layout, Ziel als Ring oder Kugel. Bericht und Collagen erscheinen in den Farben deines Stils.",
+    "size": 11802463,
+    "date": "2026-12-10",
     "prerelease": true
 }
