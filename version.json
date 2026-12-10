@@ -1,10 +1,10 @@
 {
-    "versionCode": 204,
-    "version": "5.4",
+    "versionCode": 205,
+    "version": "5.5",
     "apk": "Leichtwerk.apk",
-    "sha256": "9fb29815adb2a5c25bcacc5044d90913b64b62e3997085a30c47917f6fe9d8aa",
-    "notes": "Die Ziel-Kugel ist jetzt mit Wasser gefüllt: Wellen an der Oberfläche, und beim Kippen des Handys schwappt es mit. Mit „Effekte reduzieren“ steht es still.",
-    "size": 11802470,
+    "sha256": "d225c66d6ec04acb5dbddf2efdedd29fd475bb86816ad0abb006362e4e20ac8d",
+    "notes": "Reiter Gewicht: Die Zeilen unter „Veränderung“ sind jetzt wie die Einträge aufgebaut – vorne die Veränderung, hinten das Gewicht. Außerdem (5.4): Wasser in der Ziel-Kugel, das beim Kippen des Handys mitschwappt.",
+    "size": 11802459,
     "date": "2026-12-10",
     "prerelease": true
 }
