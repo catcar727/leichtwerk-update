@@ -1,10 +1,10 @@
 {
-    "versionCode": 207,
-    "version": "5.7",
+    "versionCode": 208,
+    "version": "5.8",
     "apk": "Leichtwerk.apk",
-    "sha256": "4fd6acc180a6d2f56a19f552a2fc17134b06471d29aee12213c8f6d069ca031f",
-    "notes": "Abzeichen sind zurück: Medaillen von Bronze bis Diamant mit Feier und Ton. Intro beim Start (Film bzw. stiller Ring in den Ruhepol-Stilen) mit wählbarem Intro-Ton. Zyklus-Kalender (optional) mit Prognose, fruchtbaren Tagen und Phasen im Gewichtsverlauf. Illustrationen in leeren Bereichen.",
-    "size": 13245713,
+    "sha256": "85f3a0e0f2a3ca24472b6985dc7d267d3f534f847b264cfe9aa4c1d29189a920",
+    "notes": "Infos zur Version: der ganze Versionsverlauf zum Nachlesen. Die ausführliche Datenschutzerklärung ist zurück und auf die neue App angepasst, dazu das Impressum. Alles unter Einstellungen → Info & Hilfe.",
+    "size": 13278488,
     "date": "2026-12-10",
     "prerelease": true
 }
