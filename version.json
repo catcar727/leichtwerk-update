@@ -1,10 +1,10 @@
 {
-    "versionCode": 211,
-    "version": "5.11",
+    "versionCode": 212,
+    "version": "5.12",
     "apk": "Leichtwerk.apk",
-    "sha256": "bc46d13bb2294c926ac6af972a29124df8b564d60e82c8511f0f28782a6be791",
-    "notes": "Die Versionsnummer steht jetzt klein direkt hinter dem App-Namen auf derselben Linie.",
-    "size": 13278483,
+    "sha256": "89c74cb01790c1be8e1fb23cd1d3743f791639103484d8dc608fda2617264060",
+    "notes": "Acht neue Intro-Töne ersetzen die bisherigen. Standard ist jetzt der Kino-Whoosh. Auswahl: Einstellungen → Intro & Klänge → Ton beim Intro.",
+    "size": 13317212,
     "date": "2026-12-10",
     "prerelease": false
 }
