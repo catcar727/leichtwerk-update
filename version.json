@@ -1,10 +1,10 @@
 {
-    "versionCode": 208,
-    "version": "5.8",
+    "versionCode": 209,
+    "version": "5.9",
     "apk": "Leichtwerk.apk",
-    "sha256": "85f3a0e0f2a3ca24472b6985dc7d267d3f534f847b264cfe9aa4c1d29189a920",
-    "notes": "Infos zur Version: der ganze Versionsverlauf zum Nachlesen. Die ausführliche Datenschutzerklärung ist zurück und auf die neue App angepasst, dazu das Impressum. Alles unter Einstellungen → Info & Hilfe.",
-    "size": 13278488,
+    "sha256": "438d57e371b83806454fa37aa4d0ecd406eed983c71280e4881b664b90263372",
+    "notes": "Die Ziel-Kugel ist jetzt räumlich gezeichnet: Glaskugel mit Glanzlichtern und Schatten, Wasseroberfläche leicht von oben gesehen. Die Welle am Rand kippt in einer fließenden Bewegung über, und das Wasser folgt dem Kippen des Handys gleichmäßiger.",
+    "size": 13278478,
     "date": "2026-12-10",
     "prerelease": true
 }
