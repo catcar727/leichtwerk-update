@@ -1,10 +1,10 @@
 {
-    "versionCode": 206,
-    "version": "5.6",
+    "versionCode": 207,
+    "version": "5.7",
     "apk": "Leichtwerk.apk",
-    "sha256": "e4c42116552144a0f77e65ca69e45e424a2ed9e5452cbc5f7d8b936672888e66",
-    "notes": "Ziel-Kugel: Das Wasser bewegt sich langsamer und reagiert träger aufs Kippen; an den Rändern läuft eine Welle hoch, bricht mit Gischt und kippt zur Mitte zurück. Reiter Gewicht: Veränderung überall mit zwei Nachkommastellen.",
-    "size": 11802470,
+    "sha256": "4fd6acc180a6d2f56a19f552a2fc17134b06471d29aee12213c8f6d069ca031f",
+    "notes": "Abzeichen sind zurück: Medaillen von Bronze bis Diamant mit Feier und Ton. Intro beim Start (Film bzw. stiller Ring in den Ruhepol-Stilen) mit wählbarem Intro-Ton. Zyklus-Kalender (optional) mit Prognose, fruchtbaren Tagen und Phasen im Gewichtsverlauf. Illustrationen in leeren Bereichen.",
+    "size": 13245713,
     "date": "2026-12-10",
     "prerelease": true
 }
