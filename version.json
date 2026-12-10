@@ -1,10 +1,10 @@
 {
-    "versionCode": 216,
-    "version": "5.16",
+    "versionCode": 217,
+    "version": "5.17",
     "apk": "Leichtwerk.apk",
-    "sha256": "62ca52a1a4437efebe5acad10095b7b68fecd583fb1c7732b88944e367423b6a",
-    "notes": "Testversion: Ziel-Kugel aus in Blender gerendertem Glas. Gewichtsdiagramm mit runden Gewichtslinien, Monatsmarken und hervorgehobenem aktuellem Wert; Schalter „3D“ direkt am Diagramm; Antippen öffnet keinen Eintrag mehr.",
-    "size": 13425490,
+    "sha256": "ee7cd4e9a99209947bc26c1af5d92d020c229dc8eb41ffb7e89b504dfeaf0902",
+    "notes": "Testversion: Ziel-Kugel aus in Blender gerendertem Glas, das Wasser bricht jetzt auch an Vorder- und Rückwand (Handy vor- und zurückkippen). Gewichtsdiagramm mit runden Gewichtslinien, Monatsmarken und hervorgehobenem aktuellem Wert; Schalter „3D“ direkt am Diagramm; Antippen öffnet keinen Eintrag mehr.",
+    "size": 13441871,
     "date": "2026-12-10",
     "prerelease": true
 }
