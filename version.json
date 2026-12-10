@@ -1,10 +1,10 @@
 {
-    "versionCode": 214,
-    "version": "5.14",
+    "versionCode": 215,
+    "version": "5.15",
     "apk": "Leichtwerk.apk",
-    "sha256": "b4f9218073177c97a2bd983568d0bec1bafebb11489f82dc715d44d448b54f55",
-    "notes": "Testversion: Die Effekte der bisherigen Optik sind zurück – Milchglas-Karten, Leuchten, Metallic-Zahlen, Muster (Carbon, Papier, Marmor), Federn und Lichtpunkte, Logo mit Feder, leuchtende Kugel mit Halo. Aufbau unverändert.",
-    "size": 13358539,
+    "sha256": "72329a682f14b7bc3de0e38eef3d7622bed16abf2b9b6fc1101b0a0904e00284",
+    "notes": "Die Effekte der bisherigen Optik sind zurück: Milchglas-Karten, Leuchten, Metallic-Zahlen, Muster (Carbon, Papier, Marmor), Federn und Lichtpunkte, Logo mit Feder, leuchtende Kugel mit Halo. Aufbau und Bedienung bleiben unverändert.",
+    "size": 13358542,
     "date": "2026-12-10",
-    "prerelease": true
+    "prerelease": false
 }
