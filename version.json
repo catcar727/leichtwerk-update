@@ -1,10 +1,10 @@
 {
-    "versionCode": 218,
-    "version": "5.18",
+    "versionCode": 219,
+    "version": "5.19",
     "apk": "Leichtwerk.apk",
-    "sha256": "19167afaab667ed1a30e925c153efa935309f9fea98e59a0b04cd255707a2bd4",
-    "notes": "Testversion: Weihnachts-Miniwelt in der Ziel-Kugel (Fachwerkhäuser, beleuchtete Tannen, Marktstand, gefrorener See mit Schlittschuh-Kindern, Schneefall) bis 26.12., abschaltbar. Dazu aus 5.16/5.17: Glaskugel aus Blender, Wasser kippt nach vorn und hinten, Diagramm mit Monatsmarken und 3D-Schalter, Antippen öffnet keinen Eintrag mehr.",
-    "size": 13469590,
+    "sha256": "76c80be005572d569c286b5af07b3d7e8dcdd9d6c2b9fb3f982f506ee435727e",
+    "notes": "Testversion: 17 Miniwelten in der Ziel-Kugel (alle Feiertage in BW, Silvester, Halloween, Valentinstag, Fasching, Nikolaus, Geburtstag) mit „Anlass testen“ unter Darstellung anpassen. Tägliche Erinnerung ans Wiegen um 08:00 Uhr und Überraschung an Feiertagen (Einstellungen → Erinnerungen).",
+    "size": 13760589,
     "date": "2026-12-10",
     "prerelease": true
 }
