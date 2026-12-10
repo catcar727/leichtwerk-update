@@ -1,10 +1,10 @@
 {
-    "versionCode": 221,
-    "version": "5.21",
+    "versionCode": 222,
+    "version": "5.22",
     "apk": "Leichtwerk.apk",
-    "sha256": "58c5aabcc8246bf0888a6059814d3360b57b9ee8507108dd66a8697b2e9be3e8",
-    "notes": "Ziel-Kugel aus echtem Glas, Wasser kippt in alle Richtungen. Gewichtsdiagramm mit Monatsmarken, runden Gewichtslinien und 3D-Schalter. Tägliche Erinnerung ans Wiegen (08:00 Uhr, abschaltbar). Und: An besonderen Tagen wartet in der Kugel eine Überraschung.",
-    "size": 13778050,
+    "sha256": "5a2c40f0b8f601e8cac80a1a3384ad609ff0ee3958114862c97284ac77ddcb58",
+    "notes": "Ziel-Kugel antippen für die große Ansicht. Erinnerung passt sich an deine übliche Wiegezeit an. Blutdruck-Diagramm mit Monatsmarken und hervorgehobener letzter Messung. Effekte werden auf langsameren Handys automatisch zurückgenommen.",
+    "size": 13798538,
     "date": "2026-12-10",
     "prerelease": false
 }
