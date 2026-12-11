@@ -1,10 +1,10 @@
 {
-    "versionCode": 223,
-    "version": "5.23",
+    "versionCode": 224,
+    "version": "5.24",
     "apk": "Leichtwerk.apk",
-    "sha256": "bfdbecfdd6b36e062a432c390a9fab6e6094360d1cb53e388bce1dddd9d823d9",
-    "notes": "Die Ziel-Kugel zeigt bis zu einem besonderen Tag das normale Wasser – die Überraschung erscheint erst am Tag selbst.",
-    "size": 13798540,
-    "date": "2026-12-10",
+    "sha256": "8e7c27182b26151cf2f180cf92247cdf7daa723c1eab2a8bdb410161484debe3",
+    "notes": "Ziel-Karte neu: Fortschritt als Ring um die Kugel, Prozent und Restgewicht daneben, Veränderung in Prozent. Kleiner Schalter oben rechts wechselt zwischen drei Ansichten.",
+    "size": 13814927,
+    "date": "2026-12-11",
     "prerelease": false
 }
