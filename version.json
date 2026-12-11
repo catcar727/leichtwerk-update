@@ -1,10 +1,10 @@
 {
-    "versionCode": 232,
-    "version": "5.32",
+    "versionCode": 233,
+    "version": "5.33",
     "apk": "Leichtwerk.apk",
-    "sha256": "225066e5169512b26c8d291a1ed1aea4f423b7d4878e7f7bb13d9658c9a47fe3",
-    "notes": "Testversion: Auch in den Überraschungs-Kugeln bewegen sich jetzt die Figuren. Ausprobieren: Darstellung anpassen → Anlass testen.",
-    "size": 14443013,
+    "sha256": "b6b5b4520c608a540f9846f2aad64929d02f4de04b44e86b3a01f0baf0116b68",
+    "notes": "Testversion: Einstellungen in sieben Bereichen mit Suche, alles zur Kugel unter „Ziel-Kugel“, Test-Schalter unter „Testen“. Das Intro zeigt in jedem Stil den Film mit der Feder.",
+    "size": 14459385,
     "date": "2026-12-11",
     "prerelease": true
 }
