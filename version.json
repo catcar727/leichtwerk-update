@@ -1,10 +1,10 @@
 {
-    "versionCode": 225,
-    "version": "5.25",
+    "versionCode": 226,
+    "version": "5.26",
     "apk": "Leichtwerk.apk",
-    "sha256": "b8f8f9ce78ea96c90d14bc6691fcd18ce2c95b955f76f75acf7bed3c64a19831",
-    "notes": "Der Schalter in der Karte „Ziel“ wechselt jetzt bei jedem Antippen zuverlässig zur nächsten Ansicht.",
-    "size": 13814930,
+    "sha256": "dd9f7f847fb05aecfd75d8a179d3481670f01d021f3fc00437244d162c642915",
+    "notes": "Testversion: Jahreszeiten in der Ziel-Kugel (Winter, Frühling, Sommer, Herbst). Auswahl mit Vorschau unter Einstellungen → Darstellung anpassen → Kugel-Motiv.",
+    "size": 13915525,
     "date": "2026-12-11",
-    "prerelease": false
+    "prerelease": true
 }
