@@ -1,10 +1,10 @@
 {
-    "versionCode": 227,
-    "version": "5.27",
+    "versionCode": 228,
+    "version": "5.28",
     "apk": "Leichtwerk.apk",
-    "sha256": "08d6a3899436a3929d3d67cdbfef4d28f57773e59ab7fb5e6c514722de39b000",
-    "notes": "Testversion: Feuerkugel – nach einem niedrigeren Eintrag brennt die Ziel-Kugel zwei Minuten lang. Zum Ausprobieren: Darstellung anpassen → Anlass testen → Feuer. Dazu die Jahreszeiten-Motive aus 5.26.",
-    "size": 13915533,
+    "sha256": "2c9f9d71906accc09deff2bb3ec21245f33a142e8da07c3ebd93f8ddf1a85385",
+    "notes": "Testversion: In den Jahreszeiten-Kugeln bewegen sich jetzt Figuren – Schlittschuhläufer, Entenfamilie, Segelboot, Ball und Drachen. Dazu Feuerkugel (5.27) und Kugel-Motiv (5.26).",
+    "size": 13952912,
     "date": "2026-12-11",
     "prerelease": true
 }
