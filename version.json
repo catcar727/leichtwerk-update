@@ -1,10 +1,10 @@
 {
-    "versionCode": 224,
-    "version": "5.24",
+    "versionCode": 225,
+    "version": "5.25",
     "apk": "Leichtwerk.apk",
-    "sha256": "8e7c27182b26151cf2f180cf92247cdf7daa723c1eab2a8bdb410161484debe3",
-    "notes": "Ziel-Karte neu: Fortschritt als Ring um die Kugel, Prozent und Restgewicht daneben, Veränderung in Prozent. Kleiner Schalter oben rechts wechselt zwischen drei Ansichten.",
-    "size": 13814927,
+    "sha256": "b8f8f9ce78ea96c90d14bc6691fcd18ce2c95b955f76f75acf7bed3c64a19831",
+    "notes": "Der Schalter in der Karte „Ziel“ wechselt jetzt bei jedem Antippen zuverlässig zur nächsten Ansicht.",
+    "size": 13814930,
     "date": "2026-12-11",
     "prerelease": false
 }
