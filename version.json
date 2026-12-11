@@ -1,10 +1,10 @@
 {
-    "versionCode": 231,
-    "version": "5.31",
+    "versionCode": 232,
+    "version": "5.32",
     "apk": "Leichtwerk.apk",
-    "sha256": "78db1030bbb7b02aba96f323bdf373bcea67ff5da663d8710de3449906f4f43b",
-    "notes": "Testversion: Tag und Nacht in allen Kugeln (Lichterketten, Glühwürmchen, Lagerfeuer, Kürbislaternen), aktuelles Wetter in den Jahreszeiten-Kugeln (Kugel-Motiv → Aktuelles Wetter), drei Drachenkinder im Herbst. Datenschutzerklärung ergänzt.",
-    "size": 14276917,
+    "sha256": "225066e5169512b26c8d291a1ed1aea4f423b7d4878e7f7bb13d9658c9a47fe3",
+    "notes": "Testversion: Auch in den Überraschungs-Kugeln bewegen sich jetzt die Figuren. Ausprobieren: Darstellung anpassen → Anlass testen.",
+    "size": 14443013,
     "date": "2026-12-11",
     "prerelease": true
 }
