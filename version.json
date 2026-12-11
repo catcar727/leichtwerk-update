@@ -1,10 +1,10 @@
 {
-    "versionCode": 226,
-    "version": "5.26",
+    "versionCode": 227,
+    "version": "5.27",
     "apk": "Leichtwerk.apk",
-    "sha256": "dd9f7f847fb05aecfd75d8a179d3481670f01d021f3fc00437244d162c642915",
-    "notes": "Testversion: Jahreszeiten in der Ziel-Kugel (Winter, Frühling, Sommer, Herbst). Auswahl mit Vorschau unter Einstellungen → Darstellung anpassen → Kugel-Motiv.",
-    "size": 13915525,
+    "sha256": "08d6a3899436a3929d3d67cdbfef4d28f57773e59ab7fb5e6c514722de39b000",
+    "notes": "Testversion: Feuerkugel – nach einem niedrigeren Eintrag brennt die Ziel-Kugel zwei Minuten lang. Zum Ausprobieren: Darstellung anpassen → Anlass testen → Feuer. Dazu die Jahreszeiten-Motive aus 5.26.",
+    "size": 13915533,
     "date": "2026-12-11",
     "prerelease": true
 }
