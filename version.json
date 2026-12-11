@@ -1,10 +1,10 @@
 {
-    "versionCode": 230,
-    "version": "5.30",
+    "versionCode": 231,
+    "version": "5.31",
     "apk": "Leichtwerk.apk",
-    "sha256": "7bb5b4f0b106d25972b636d5c3a2c26d5c321faaf79cbace08710bfd69cd8c37",
-    "notes": "Testversion: Die Figuren in den Jahreszeiten-Kugeln laufen in einer nahtlosen Schleife und beginnen beim Wechseln der Ansicht nicht mehr von vorn. In der Winter-Kugel schneit es deutlich sichtbarer.",
-    "size": 13952915,
+    "sha256": "78db1030bbb7b02aba96f323bdf373bcea67ff5da663d8710de3449906f4f43b",
+    "notes": "Testversion: Tag und Nacht in allen Kugeln (Lichterketten, Glühwürmchen, Lagerfeuer, Kürbislaternen), aktuelles Wetter in den Jahreszeiten-Kugeln (Kugel-Motiv → Aktuelles Wetter), drei Drachenkinder im Herbst. Datenschutzerklärung ergänzt.",
+    "size": 14276917,
     "date": "2026-12-11",
     "prerelease": true
 }
