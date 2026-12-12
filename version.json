@@ -1,10 +1,10 @@
 {
-    "versionCode": 234,
-    "version": "5.34",
+    "versionCode": 235,
+    "version": "5.35",
     "apk": "Leichtwerk.apk",
-    "sha256": "93e949b3205e438587236a3daf33260c8d3ab8385a84d93aee30c918912d9357",
-    "notes": "Die Ziel-Kugel erwacht: vier Jahreszeiten zur Wahl, bewegte Figuren, Tag und Nacht, auf Wunsch dein aktuelles Wetter – und Feuer mit Countdown, wenn du abgenommen hast. Dazu aufgeräumte Einstellungen mit Suche.",
-    "size": 14459405,
+    "sha256": "47f9187c773baf0ceefba77109bb8ec6cf48425f113e7241758d9790eed5830e",
+    "notes": "Einträge bei Gewicht, Blutdruck und Spritzen lassen sich jetzt sichtbar antippen, ändern und löschen. Die Start-Infos zeigen die Neuerungen der Ziel-Kugel mit Bildern: Jahreszeiten, Bewegung, Tag und Nacht, Wetter und Feuerkugel. Zahlen in den Listen stehen sauber untereinander.",
+    "size": 14717091,
     "date": "2026-12-12",
     "prerelease": false
 }
