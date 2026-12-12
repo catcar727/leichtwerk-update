@@ -1,10 +1,10 @@
 {
-    "versionCode": 233,
-    "version": "5.33",
+    "versionCode": 234,
+    "version": "5.34",
     "apk": "Leichtwerk.apk",
-    "sha256": "b6b5b4520c608a540f9846f2aad64929d02f4de04b44e86b3a01f0baf0116b68",
-    "notes": "Testversion: Einstellungen in sieben Bereichen mit Suche, alles zur Kugel unter „Ziel-Kugel“, Test-Schalter unter „Testen“. Das Intro zeigt in jedem Stil den Film mit der Feder.",
-    "size": 14459385,
-    "date": "2026-12-11",
-    "prerelease": true
+    "sha256": "93e949b3205e438587236a3daf33260c8d3ab8385a84d93aee30c918912d9357",
+    "notes": "Die Ziel-Kugel erwacht: vier Jahreszeiten zur Wahl, bewegte Figuren, Tag und Nacht, auf Wunsch dein aktuelles Wetter – und Feuer mit Countdown, wenn du abgenommen hast. Dazu aufgeräumte Einstellungen mit Suche.",
+    "size": 14459405,
+    "date": "2026-12-12",
+    "prerelease": false
 }
