@@ -1,10 +1,10 @@
 {
-    "versionCode": 235,
-    "version": "5.35",
+    "versionCode": 236,
+    "version": "5.36",
     "apk": "Leichtwerk.apk",
-    "sha256": "47f9187c773baf0ceefba77109bb8ec6cf48425f113e7241758d9790eed5830e",
-    "notes": "Einträge bei Gewicht, Blutdruck und Spritzen lassen sich jetzt sichtbar antippen, ändern und löschen. Die Start-Infos zeigen die Neuerungen der Ziel-Kugel mit Bildern: Jahreszeiten, Bewegung, Tag und Nacht, Wetter und Feuerkugel. Zahlen in den Listen stehen sauber untereinander.",
-    "size": 14717091,
-    "date": "2026-12-12",
+    "sha256": "6f40728501f5429ba622f62a5bbb82645d390171825f859dd040f101ec1c6e6a",
+    "notes": "Beim Gewicht lässt sich die Spritze des Tages jetzt gleich mit eintragen: Schalter „Spritze an diesem Tag“, dazu Medikament und Menge.",
+    "size": 14737363,
+    "date": "2026-12-13",
     "prerelease": false
 }
