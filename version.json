@@ -1,10 +1,10 @@
 {
-    "versionCode": 236,
-    "version": "5.36",
+    "versionCode": 237,
+    "version": "5.37",
     "apk": "Leichtwerk.apk",
-    "sha256": "6f40728501f5429ba622f62a5bbb82645d390171825f859dd040f101ec1c6e6a",
-    "notes": "Beim Gewicht lässt sich die Spritze des Tages jetzt gleich mit eintragen: Schalter „Spritze an diesem Tag“, dazu Medikament und Menge.",
-    "size": 14737363,
+    "sha256": "8edb7c19530d309dcb080d986734a0987d0845d78f4a806c653836c9c1a319ab",
+    "notes": "Die Updates haben in den Einstellungen einen eigenen Bereich ganz oben: installierte Version, Knopf „Nach Updates suchen“ und ein gefundenes Update zum Installieren, auch nach „Später“.",
+    "size": 14758360,
     "date": "2026-12-13",
     "prerelease": false
 }
