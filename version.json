@@ -1,10 +1,10 @@
 {
-    "versionCode": 239,
-    "version": "5.39",
+    "versionCode": 240,
+    "version": "5.40",
     "apk": "Leichtwerk.apk",
-    "sha256": "d88d7ad3238b3e7dc7739b17370bcd11aac3f9c1e1abb6e6669f4f233dd8cdc6",
-    "notes": "Neues Fenster zum Erfassen: Gewicht mit −/+ und Vergleich, die Spritze des Tages (mit Hinweis, wenn sie fällig ist), Zyklus (wenn eingeschaltet) und Fotos auf einen Blick.",
-    "size": 14817255,
+    "sha256": "7b0030eb9a619a47406d2b94ff1f1abe916b3f2d1a374edca12b304a321ab701",
+    "notes": "Wochen und Ø pro Woche zählen jetzt ab deinem Start statt ab der ältesten Messung (z. B. alte Werte aus Health Connect). Startdatum im Profil einstellbar.",
+    "size": 14846035,
     "date": "2026-12-19",
     "prerelease": false
 }
