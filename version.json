@@ -1,10 +1,10 @@
 {
-    "versionCode": 237,
-    "version": "5.37",
+    "versionCode": 238,
+    "version": "5.38",
     "apk": "Leichtwerk.apk",
-    "sha256": "8edb7c19530d309dcb080d986734a0987d0845d78f4a806c653836c9c1a319ab",
-    "notes": "Die Updates haben in den Einstellungen einen eigenen Bereich ganz oben: installierte Version, Knopf „Nach Updates suchen“ und ein gefundenes Update zum Installieren, auch nach „Später“.",
-    "size": 14758360,
-    "date": "2026-12-13",
-    "prerelease": false
+    "sha256": "c371dd5ee252f7f200744bdbe6a1d45ed273b8e3f153f729208d6d0a96f0f5f6",
+    "notes": "Testversion: „Gewicht eintragen“ öffnet ein eigenes Fenster mit Karten für Gewicht (−/+ und Vergleich), Spritze, Zyklus (wenn eingeschaltet) und Fotos.",
+    "size": 14791118,
+    "date": "2026-12-19",
+    "prerelease": true
 }
