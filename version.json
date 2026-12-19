@@ -1,10 +1,10 @@
 {
-    "versionCode": 238,
-    "version": "5.38",
+    "versionCode": 239,
+    "version": "5.39",
     "apk": "Leichtwerk.apk",
-    "sha256": "c371dd5ee252f7f200744bdbe6a1d45ed273b8e3f153f729208d6d0a96f0f5f6",
-    "notes": "Testversion: „Gewicht eintragen“ öffnet ein eigenes Fenster mit Karten für Gewicht (−/+ und Vergleich), Spritze, Zyklus (wenn eingeschaltet) und Fotos.",
-    "size": 14791118,
+    "sha256": "d88d7ad3238b3e7dc7739b17370bcd11aac3f9c1e1abb6e6669f4f233dd8cdc6",
+    "notes": "Neues Fenster zum Erfassen: Gewicht mit −/+ und Vergleich, die Spritze des Tages (mit Hinweis, wenn sie fällig ist), Zyklus (wenn eingeschaltet) und Fotos auf einen Blick.",
+    "size": 14817255,
     "date": "2026-12-19",
-    "prerelease": true
+    "prerelease": false
 }
