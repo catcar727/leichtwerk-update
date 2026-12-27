@@ -1,10 +1,10 @@
 {
-    "versionCode": 240,
-    "version": "5.40",
+    "versionCode": 241,
+    "version": "5.41",
     "apk": "Leichtwerk.apk",
-    "sha256": "7b0030eb9a619a47406d2b94ff1f1abe916b3f2d1a374edca12b304a321ab701",
-    "notes": "Wochen und Ø pro Woche zählen jetzt ab deinem Start statt ab der ältesten Messung (z. B. alte Werte aus Health Connect). Startdatum im Profil einstellbar.",
-    "size": 14846035,
-    "date": "2026-12-19",
+    "sha256": "c79aed8bc8c0964172d04ff24dca099e867c6b2c938646031a8619eaf5f41137",
+    "notes": "Teilen-Knopf oben rechts (App weiterempfehlen, Bericht, Fotos) und Herabziehen zum Aktualisieren auf Start, Gewicht, Blutdruck und Spritzen.",
+    "size": 14870035,
+    "date": "2026-12-27",
     "prerelease": false
 }
