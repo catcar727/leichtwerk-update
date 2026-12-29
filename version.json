@@ -1,10 +1,10 @@
 {
-    "versionCode": 241,
-    "version": "5.41",
+    "versionCode": 242,
+    "version": "5.42",
     "apk": "Leichtwerk.apk",
-    "sha256": "c79aed8bc8c0964172d04ff24dca099e867c6b2c938646031a8619eaf5f41137",
-    "notes": "Teilen-Knopf oben rechts (App weiterempfehlen, Bericht, Fotos) und Herabziehen zum Aktualisieren auf Start, Gewicht, Blutdruck und Spritzen.",
-    "size": 14870035,
-    "date": "2026-12-27",
+    "sha256": "192223ae5b24c4af88cac1649441c5126518a26916c6f83bbc60de9125a62bbc",
+    "notes": "Leichtwerk zieht in den Play Store um. Bitte installieren: Die App zeigt danach, wie du Chris deine Google-E-Mail-Adresse schickst und umsteigst. Deine Daten bleiben erhalten.",
+    "size": 14886415,
+    "date": "2026-12-29",
     "prerelease": false
 }
